@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Sana Saeed 👋
 
-<!--
-**sana-saeed-tech/sana-saeed-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Microsoft Dynamics 365 Finance & Operations Developer | .NET Developer
 
-Here are some ideas to get you started:
+Software developer with 10+ years of experience building and supporting business applications using Microsoft technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My experience spans Microsoft Dynamics 365 Finance & Operations, X++, C#, .NET, SQL Server and Azure integrations. I enjoy solving technical problems, developing business solutions and learning new technologies.
+
+💻 Technical Skills
+
+- Dynamics 365 Finance & Operations: X++, customisations, extensions, Chain of Command, forms, tables, classes, data entities, SSRS, DMF
+- .NET: C#, ASP.NET, Entity Framework, REST APIs
+- Databases: SQL Server, T-SQL
+- Azure & Integration: Azure Functions, API integrations, data transformation
+- Tools: Visual Studio, Azure DevOps, LCS, Git
+
+🌱 Currently Exploring
+
+- Azure integration solutions
+- Power Platform & Dataverse
+- AI-assisted software development
+- Modern development practices
+
+🚀 Portfolio Projects
+
+I'm currently building practical projects to showcase my technical skills and development experience.
+
+🤝 Let's Connect
+
+- LinkedIn: "Connect with me" (https://au.linkedin.com/in/sanasaeed-au)
